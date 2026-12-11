@@ -125,6 +125,9 @@ lequelprendre est édité par Nick van Straaten, un éditeur indépendant basé 
 - [Les 10 meilleurs PC portables à moins de 1000 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-moins-de-1000-euros.html): #1 Acer Swift Go 14 SFG14-63-R11S
 - [Meilleur PC portable tactile à moins de 700 euros (2026)](https://lequelprendre.fr/meilleur/meilleur-pc-portable-tactile-moins-de-700-euros.html): #1 ASUS Vivobook S14 Flip TN3402YA-LZ348W
 - [Meilleur écran PC 24 pouces à moins de 150 euros (2026)](https://lequelprendre.fr/meilleur/meilleur-ecran-pc-24-pouces-moins-de-150-euros.html): #1 AOC Gaming 24G4X
+- [Les 10 meilleurs PC portables 14 pouces à moins de 600 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-14-pouces-moins-de-600-euros.html): #1 Acer Aspire Go 14 AG14-22P-R909
+- [Les 10 meilleurs PC portables gamer à moins de 2000 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-gamer-moins-de-2000-euros.html): #1 ASUS ROG Strix G16 G614PR-RV080W
+- [Les 10 meilleurs PC portables 2 en 1 à moins de 600 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-2-en-1-moins-de-600-euros.html): #1 Acer Aspire 3 Spin 14 A3SP14-31PT-36HK
 
 ## Jeux vidéo
 
@@ -134,6 +137,7 @@ lequelprendre est édité par Nick van Straaten, un éditeur indépendant basé 
 - [Meilleur clavier gamer à moins de 100 euros (2026)](https://lequelprendre.fr/meilleur/meilleur-clavier-gamer-moins-de-100-euros.html): #1 HyperX Alloy Origins Core
 - [Meilleur écran PC gamer 27 pouces à moins de 300 euros (2026)](https://lequelprendre.fr/meilleur/meilleur-ecran-pc-gamer-27-pouces-moins-de-300-euros.html): #1 LG UltraGear 27GS75Q-B
 - [Meilleure manette PC à moins de 50 euros (2026)](https://lequelprendre.fr/meilleur/meilleure-manette-pc-moins-de-50-euros.html): #1 8BitDo Ultimate 2C sans fil
+- [Les 10 meilleurs écrans PC 4K à moins de 300 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-ecran-pc-4k-moins-de-300-euros.html): #1 Dell 27 Plus S2725QS
 
 ## Santé
 
