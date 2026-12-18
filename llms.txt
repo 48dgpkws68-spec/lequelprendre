@@ -176,6 +176,11 @@ lequelprendre est édité par Nick van Straaten, un éditeur indépendant basé 
 - [Les 5 meilleures alternatives au MacBook Air à moins de 800 euros en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-alternative-macbook-air-moins-de-800-euros.html): #1 ASUS Vivobook 14 S1407QA-LY043W
 - [Les 10 meilleures imprimantes multifonctions à moins de 150 euros en 2026](https://lequelprendre.fr/meilleur/meilleure-imprimante-multifonction-moins-de-150-euros.html): #1 Brother DCP-J1310DW
 - [Les 10 meilleures chaises de bureau ergonomiques à moins de 200 euros en 2026](https://lequelprendre.fr/meilleur/meilleure-chaise-de-bureau-ergonomique-moins-de-200-euros.html): #1 SIHOO M57
+- [Les 10 meilleurs PC portables pour l'IA en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-pour-ia.html): #1 ASUS Zenbook A14 UX3407RA-QD011W
+- [Les 10 meilleurs PC portables pour l'IA locale en 2026 (Ollama, LM Studio)](https://lequelprendre.fr/meilleur/meilleur-pc-portable-pour-ia-locale.html): #1 Apple MacBook Pro 14 M5 32 Go 1 To
+- [Les 10 PC portables les plus rapides en 2026](https://lequelprendre.fr/meilleur/pc-portable-le-plus-rapide.html): #1 MSI Vector 17 HX AI A2XWJG-009FR
+- [Les 10 ordinateurs de bureau les plus rapides en 2026](https://lequelprendre.fr/meilleur/ordinateur-de-bureau-le-plus-rapide.html): #1 Sedatech PC Gamer Ryzen 7 9800X3D RTX 5090 32 Go 2 To
+- [Les 10 meilleurs PC portables pour Excel en 2026](https://lequelprendre.fr/meilleur/meilleur-pc-portable-pour-excel.html): #1 LG Gram 17Z90TL-G.AU8BF
 
 ## Audio
 
